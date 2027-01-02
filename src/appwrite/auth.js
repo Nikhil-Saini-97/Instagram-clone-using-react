@@ -13,7 +13,7 @@ class auth {
 
     async createAccount({email, password, name}) {
         try {
-            const userAccount = await this.account.create({ID.unique(), email, password, name});
+            const userAccount = await this.account.create(ID.unique(), email, password, name);
             if(userAccount) {
                 // means direcly login the user:
                 return this.login({email, password});
